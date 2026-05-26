@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced HTML Validation Form</title>
+</head>
+<body>
+
+<h2>Advanced Validation Form</h2>
+
+<form>
+
+    <!-- Name Validation -->
+    <label>Student Name:</label><br>
+    <input type="text"
+           placeholder="Enter Name"
+           minlength="3"
+           maxlength="9"
+           pattern="[A-Za-z ]+"
+           title="Only letters allowed"
+           required>
+
+    <br><br>
+
+    <!-- Email Validation -->
+    <label>Email:</label><br>
+    <input type="email"
+           placeholder="Enter Email"
+           autocomplete="off"
+           required>
+
+    <br><br>
+
+    <!-- Contact Number Validation -->
+    <label>Contact Number:</label><br>
+    <input type="tel"
+           placeholder="Enter 10 Digit Number"
+           pattern="[6-9]{1}[0-9]{9}"
+           maxlength="10"
+           title="Start with 6-9 and enter 10 digits"
+           required>
+
+    <br><br>
+
+    <!-- Password Validation -->
+    <label>Password:</label><br>
+    <input type="password"
+           placeholder="Enter Password"
+           minlength="6"
+           maxlength="12"
+           pattern="(?=.*[A-Z])(?=.*[0-9]).{6,12}"
+           title="Must contain one uppercase and one number"
+           required>
+
+    <br><br>
+
+    <!-- Age Validation -->
+    <label>Age:</label><br>
+    <input type="number"
+           min="18"
+           max="60"
+           step="1"
+           required>
+
+    <br><br>
+
+    <!-- Date Validation -->
+    <label>Date of Birth:</label><br>
+    <input type="date"
+           min="2000-01-01"
+           max="2025-12-31"
+           required>
+
+    <br><br>
+
+    <!-- File Upload Validation -->
+    <label>Upload Resume:</label><br>
+    <input type="file"
+           accept=".pdf,.doc,.docx"
+           required>
+
+    <br><br>
+
+    <!-- URL Validation -->
+    <label>Website URL:</label><br>
+    <input type="url"
+           placeholder="https://example.com"
+           required>
+
+    <br><br>
+
+    <!-- Dropdown Validation -->
+    <label>Select Course:</label><br>
+
+    <select required>
+        <option value="">-- Select Course --</option>
+        <option>BCA</option>
+        <option>BSc CS</option>
+        <option>MCA</option>
+        <option>+2</option>
+        <option>10th</option>
+    </select>
+
+    <br><br>
+
+    <!-- Radio Validation -->
+    <label>Gender:</label><br>
+
+    <input type="radio" name="gender" required> Male
+    <input type="radio" name="gender"> Female
+    <input type="radio" name="gender"> Other
+
+    <br><br>
+
+    <!-- Checkbox Validation -->
+    <label>Skills:</label><br>
+
+    <input type="checkbox"> HTML
+    <input type="checkbox"> CSS
+    <input type="checkbox" required> JavaScript
+    <input type="checkbox"> c++
+       
+
+
+    <br><br>
+
+    <!-- Terms -->
+    <input type="checkbox" required>
+    I Agree Terms and Conditions
+
+    <br><br>
+
+    <!-- Submit -->
+    <button type="submit">Register</button>
+
+</form>
+
+</body>
+</html>
